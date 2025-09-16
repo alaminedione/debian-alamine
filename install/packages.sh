@@ -13,9 +13,10 @@ command_exists() {
 # Update package list
 sudo apt update
 
-# Install basic utilities
-echo "Installing basic utilities..."
-sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman
+# Install basic utilities and development tools
+echo "Installing basic utilities and development tools..."
+sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman \
+    gcc clang ranger gnome-boxes blueman network-manager ccache sccache zoxide
 
 # Install yt-dlp
 echo "Installing yt-dlp..."
@@ -31,6 +32,18 @@ if command_exists rustc; then
 else
     echo "Installing Rust..."
     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+fi
+
+# --- Exa (Rust-based ls replacement) ---
+if command_exists exa; then
+    echo "Exa is already installed."
+else
+    if command_exists cargo; then
+        echo "Installing Exa..."
+        cargo install exa
+    else
+        echo "Cargo (Rust package manager) not found. Please install Rust first to install Exa."
+    fi
 fi
 
 # --- Flatpak ---
