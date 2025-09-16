@@ -42,6 +42,12 @@ else
     flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 fi
 
+# --- Flatpak Applications ---
+echo "Installing Flatpak applications..."
+flatpak install -y flathub org.telegram.desktop
+flatpak install -y flathub org.onlyoffice.desktopeditors
+flatpak install -y flathub com.freedownloadmanager.fdm
+
 # --- Thunar (MTP and thumbnails) ---
 echo "Installing Thunar MTP and thumbnail plugins..."
 sudo apt install -y gvfs-backends mtp-tools tumbler tumbler-plugins-extra ffmpegthumbnailer
