@@ -48,6 +48,7 @@ while true; do
     echo "22. Configure Vim"
     echo "23. Configure Zsh"
     echo "24. Configure tap-to-click"
+    echo "25. Apply gsettings"
     echo ""
     echo "--- Themes --- (30-39)"
     echo "30. Install all themes"
@@ -70,6 +71,7 @@ while true; do
             run_script "config/vim.sh" && \
             run_script "config/zsh.sh" && \
             run_script "config/tap-to-click.sh" && \
+            run_script "config/apply-gsettings.sh" && \
             run_script "themes/layan-cursors.sh" && \
             run_script "themes/luv-icons.sh" && \
             run_script "themes/nord-gtk-theme.sh"
@@ -92,12 +94,14 @@ while true; do
         20) run_script "config/npm.sh" && \
             run_script "config/vim.sh" && \
             run_script "config/zsh.sh" && \
-            run_script "config/tap-to-click.sh"
+            run_script "config/tap-to-click.sh" && \
+            run_script "config/apply-gsettings.sh"
             ;; 
         21) run_script "config/npm.sh" ;; 
         22) run_script "config/vim.sh" ;; 
         23) run_script "config/zsh.sh" ;; 
         24) run_script "config/tap-to-click.sh" ;; 
+        25) run_script "config/apply-gsettings.sh" ;; 
         30) run_script "themes/layan-cursors.sh" && \
             run_script "themes/luv-icons.sh" && \
             run_script "themes/nord-gtk-theme.sh"
