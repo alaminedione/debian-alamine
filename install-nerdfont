@@ -1,0 +1,7 @@
+1.  bash -c "$(curl -fsSL https://raw.githubusercontent.com/officialrajdeepsingh/nerd-fonts-installer/main/install.sh)"
+2. choisir 
+3. fc-cache -f -v
+
+
+
+
