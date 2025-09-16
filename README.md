@@ -28,6 +28,3 @@ Then, run it:
 
 You can then choose to run all scripts in a category, or run scripts individually.
 
-## Rofi Themes
-
-A collection of Rofi themes can be found at [https://github.com/newmanls/rofi-themes-collection](https://github.com/newmanls/rofi-themes-collection).
