@@ -15,7 +15,7 @@ sudo apt update
 
 # Install basic utilities and development tools
 echo "Installing basic utilities and development tools..."
-sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman \
+sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman freedownloadmanager \
     gcc clang ranger gnome-boxes blueman network-manager ccache sccache zoxide
 
 # Install yt-dlp
@@ -57,9 +57,8 @@ fi
 
 # --- Flatpak Applications ---
 echo "Installing Flatpak applications..."
-flatpak install -y flathub org.telegram.desktop
-flatpak install -y flathub org.onlyoffice.desktopeditors
-flatpak install -y flathub com.freedownloadmanager.fdm
+flatpak install flathub org.telegram.desktop
+flatpak install flathub org.onlyoffice.desktopeditors
 
 # --- Thunar (MTP and thumbnails) ---
 echo "Installing Thunar MTP and thumbnail plugins..."
