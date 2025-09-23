@@ -15,7 +15,7 @@ sudo apt update
 
 # Install basic utilities and development tools
 echo "Installing basic utilities and development tools..."
-sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman freedownloadmanager \
+sudo apt install -y galculator ripgrep nodejs npm gammastep fastfetch bat trash-cli i3lock-fancy vlc feh thunar file-roller clementine podman freedownloadmanager  fd-find\
     gcc clang ranger gnome-boxes blueman network-manager ccache sccache zoxide
 
 # Install yt-dlp
@@ -45,6 +45,9 @@ else
         echo "Cargo (Rust package manager) not found. Please install Rust first to install Exa."
     fi
 fi
+
+
+#TODO: installer oneetch avec cargo
 
 # --- Flatpak ---
 if command_exists flatpak; then
